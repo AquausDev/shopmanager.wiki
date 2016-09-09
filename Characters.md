@@ -1,6 +1,6 @@
-| Character Name | Job                 | Pay ($) |
-|----------------|---------------------|---------|
-| Uncle Bob      | Unemployed          | 0       | 
-| Fred           | Shop Assistant      | 0       |  
-| Annie          | Book Shop Owner     | ?       |
-| Joe            | Joke Shop Owner     | ?       |
+| Character Name | Job                 | Pay ($) | Age  |
+|----------------|---------------------|---------|------|
+| Uncle Bob      | Unemployed          | 0       | 65   |
+| Fred           | Shop Assistant      | 0       | 21   |
+| Annie          | Book Shop Owner     | ?       | 32   |
+| Joe            | Joke Shop Owner     | ?       | 29   |
