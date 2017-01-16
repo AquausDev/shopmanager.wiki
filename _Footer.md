@@ -1,1 +1,1 @@
-Currently, all data is relevant on release v1.3-beta.
+Currently all data is relevant on release v1.3-beta.
