@@ -1,1 +1,1 @@
-Welcome to the shopmanager wiki!
+Welcome to the ShopManager Wiki. The code is currently going under a revamp so major changes will happen on the Wiki soon.
